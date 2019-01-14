@@ -1,6 +1,6 @@
 ## 디자인 결과
 
-![](https://github.com/hebal400/lookingforalba/blob/master/images/design.png?raw=true = 100x100)
+![](https://github.com/hebal400/lookingforalba/blob/master/images/design.png?raw=true {width=100px height=300px})
 
 ### 색
 남색(대표색) : RGB(53, 54, 69)
