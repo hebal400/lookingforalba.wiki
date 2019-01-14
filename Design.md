@@ -1,3 +1,4 @@
+![](https://github.com/hebal400/lookingforalba/blob/master/images/design.png?raw=true)
 ## 디자인 결과
 
 ![design](./images/design.png)
