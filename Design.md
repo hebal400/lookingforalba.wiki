@@ -1,6 +1,6 @@
 ## 디자인 결과
 
-![design](./Desktop/albatalk/design.png)
+![design](./images/design.png)
 
 ### 색
 남색(대표색) : RGB(53, 54, 69)
